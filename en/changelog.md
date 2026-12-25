@@ -3,6 +3,10 @@
 > Every change to the guide by date, newest first, taken from the repository's commit history. The page is rebuilt automatically with the site. A summary by version is in "What's new" on the [main page](README.md). Commit messages are in the language of the change (Russian or English).
 
 
+## 25 December 2026
+
+- 0.5.22: ревизии — номер прошлой ревизии, поля, подписи составителей, женский лист; рекрутские списки под видом посемейных; имя из книги; Ложный ноль 63–65; уроки процесса; GRAVEZ и Zeydele \[опыт составителя\] ([e0d8110](https://github.com/shefelchana/genealogy-guide-ru/commit/e0d8110))
+
 ## 14 December 2026
 
 - Обновления: список изменений 14.12 пересобран ([2fdaa33](https://github.com/shefelchana/genealogy-guide-ru/commit/2fdaa33))
