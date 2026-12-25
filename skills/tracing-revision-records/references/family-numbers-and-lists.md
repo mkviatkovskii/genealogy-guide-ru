@@ -54,6 +54,10 @@ In the lists of 1858 there are often **two family numbers at once: «№ 9 ре�
 · lets you **cross-check the extracts** from both revisions without guessing;
 · gives an arithmetic check: the age must grow by exactly the interval between revisions (1850→1858 = +8; by the first column +16).
 
+## 🔑 New numbers may follow the old order with a steady shift
+
+In one shtetl the households of 1851 stood in the same order as in 1834, and the numbers differed by 13–19. Compare three or four families you already know in both lists: if the shift is steady, calculate the page instead of leafing. If the 1850–51 or 1858 list has a column with the number of the previous revision, use the column first. Either way the number is only an address: given names, patronymics and ages prove that the family is the same. [one uezd, December 2026; not checked elsewhere]
+
 ## 🔑 Bessarabia: an explicit "former number" column
 In the Bessarabian revisions of 1848–54 a column gives the family's number in an earlier revision (often the 8th, sometimes two numbers in one entry); the fields also record reason and year of leaving and the age at the last revision (men only). Use such a column — it is a stated bridge, not a guessed one — but check in every volume which revision it refers to. The rule "never carry a number over" still forbids guessing. Jews there are often in separate volumes or files titled "Jewish society" (one town may have two societies); the 7th and 8th revisions for Bessarabian Jews have not been found online.
 
@@ -76,4 +80,6 @@ Districts were redrawn in the provincial reform of 1775–1785 (many new distric
 ## Recruitment books fill the gaps of lost revisions
 - **Recruit family lists from 1828:** the age per revision and the current age, notes on the dead and on those given up; women are included until the mid-1830s; individual service records give descriptions at age 12–13.
 - **Rotation books (очередные книги)** were drawn up every three years: families in the order of their turn, e.g. one Podolian uezd town in 1829 — 330 souls, a neighbouring shtetl — 141. Check whether such books for your uezd are digitised.
+- **A file captioned "family lists" (посемейные списки) may be a recruit rotation list.** An 1843 file uploaded under that caption was, by its cover, «Очередные списки» of the recruit desk: men only, families in the order of their turn, two ages (per the last revision and for the year of the list). Do not look for wives and daughters there, and do not count their absence as a zero.
+- **Such a file may cover only part of a town.** Towns were divided into precincts (участки), and the precincts could end up in different files. Sign of a gap: families known from the next revision are missing from the precinct's alphabetical index. Write "not in precinct N", not "not in the town".
 - Order in these books is the draft queue, not the street (see "Family numbers are comparable only within ONE shtetl").

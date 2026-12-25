@@ -100,5 +100,5 @@ The report must be **verifiable, not plausible**:
 
 Open the file when the situation matches the heading. Headings, so you know what is where:
 
-**`references/more-checks-and-lessons.md`** — Your own tree, the patronymic, printed text; Military databases: three false zeros; Family legends: a register and breaking them into parts; Checking a surname reading against the Morse–Beider index; Resources; Lessons of 25.11–05.12.2026; Lessons of 08.12.2026; Lessons of 12–13.12.2026.
+**`references/more-checks-and-lessons.md`** — Your own tree, the patronymic, printed text; Military databases: three false zeros; Family legends: a register and breaking them into parts; Checking a surname reading against the Morse–Beider index; Resources; Lessons of 25.11–05.12.2026; Lessons of 08.12.2026; Lessons of 12–13.12.2026; A name from a secondary book: check it together with its neighbours; Lessons of 23–25.12.2026.
 

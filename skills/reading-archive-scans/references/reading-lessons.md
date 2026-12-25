@@ -87,3 +87,9 @@ The certifying inscription of a file says **how many sheets are bound in it**. I
 ## Lessons of 12–13.12.2026
 - **Index number → act → binary search on frames.** With an act number from an index, open a frame in the middle, read the printed act number, halve the interval; 3–5 frames usually reach the act. Always read the act: two index "hits" (same surname, rare given name) proved to be different families by the parents' names.
 - **Map the volume with control frames before reading.** Look at roughly every 20th frame first and write down which years and forms are really there: a file catalogued as "restored records 1899–1921" was in fact copies of the current 1921 register.
+
+## Lessons of 23–25.12.2026
+- **Look for alphabetical indexes inside the file.** Each precinct or section may have its own, usually after the list. Find them while mapping the volume and read them first; supplementary lists are often not in the index.
+- **Reading a whole shtetl anyway? Make a register once.** Write out every head of household with number and page, then sort by surname (one shtetl gave 400–470 rows). The next surname is checked in a minute, and nobody rereads the volume.
+- **Split a large volume by page ranges, not by surnames**, and give readers a neutral list ("these surnames occur in the area"). A reader who expects a surname sees it more readily.
+- **A disputed letter is settled by another hand.** One reader saw «б», the others «л». Find the same man written by other clerks (list, index, women's sheet, community resolution), and compare how this clerk writes both letters in undisputed words.

@@ -58,3 +58,17 @@ Verified: «Штейнтманъ» and «Кравнецъ» [Steintman, Kravnets
 - **GEDCOM date qualifiers are not dates.** `AFT 1889`, `BEF 1900`, `ABT 1850` mean after, before, about. A script that read `AFT 1889` as "died 1889" produced false conclusions; parse the qualifier, and treat AFT/BEF as open bounds.
 - **Questions before findings.** If a relative gets your questions and the found document in one letter, their "yes, that's her" is not independent confirmation — the level stays 🟡. Send the questions first, show the finding after the answer.
 - **Two index hits are not one family.** Two index entries with the same surname and a rare given name proved to be different families once the acts were read (different parents). Always read the act behind an index number.
+
+## A name from a secondary book: check it together with its neighbours
+A local-history book listed about fifteen people, one of them with the surname in question, but the records had no such man. When the whole list was checked, several others turned up in a file of the same years under similar but different surnames: the book had misread letters, and the wanted surname was probably someone else's.
+1. Write out the whole list, not just your person.
+2. Find two or three neighbours in the original.
+3. See how the book distorts their surnames; only then judge your own.
+4. Ask what the list is: which place and which group (all residents? officials? the men who signed a revision list?).
+Until the document the book cites has been seen, the conclusion is at most 🟡.
+
+## Lessons of 23–25.12.2026
+- **An earlier zero covers only the surnames searched then.** "Revision viewed, empty" from a search for one surname says nothing about another. Log the surnames with every zero, and read the log that way.
+- **"Too busy" can arrive with HTTP 200.** Wikimedia Commons search under load returned an error body (`cirrussearch-too-busy-error`) with a success code. Print the body, wait, repeat more slowly; do not log "0 files".
+- **Check that the site covers the country at all.** Query a neighbouring town or a common surname from the same place first. An Israeli grave was once sent to a site of Ukrainian cemeteries.
+- **Check the brief against the person's card.** A brief went out with an error that had already been corrected (a mother named as a wife).

@@ -40,3 +40,12 @@ Odnodvortsy are personally free descendants of the 16th–17th-century southern-
 - **The women's half at once.** For every household hit, read the women's page of the same spread right away: a mother's or wife's name (and her patronymic) can settle identity — or show that a "daughter" belongs to another household.
 
 - **Identity across rungs** needs the three signs (see `verifying-genealogy-findings`); a recomputed age is one measurement.
+
+## Lessons of 23–25.12.2026
+From a complete reading of one uezd's lists, 1834–1858. Treat them as leads, not rules, in other guberniyas.
+- **Read the margins.** Clerks went on noting transfers in the margin of an 1858 list for decades: "transferred to the meshchane of shtetl N", with a date and a case number (notes of 1882 and 1887 in one file). That is a ready address for the next search.
+- **Read the last pages of each list.** The compilers (сказкосоставители) signed there, sometimes in Hebrew letters too: residents of the shtetl with given name and patronymic. A name quoted in a local-history book may come from such a signature.
+- **Check a hard surname on the women's sheet.** "So-and-so's wife" repeats the surname in another case, often more legibly.
+- **Search by the set of ages.** When the surname is distorted, look for the father and sons by their ages plus the years between the revisions.
+- **Compare the patronymic in two revisions.** A clerk could give a brother the father's or the grandfather's patronymic. One mismatch does not split a family, and two men are not merged without a second document.
+- **Take the place name from the printed heading of every sheet**, not from the first title: one volume holds several shtetls, and three families were once filed under the wrong one.
