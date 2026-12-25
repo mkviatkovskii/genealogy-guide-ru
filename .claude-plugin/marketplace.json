@@ -7,7 +7,7 @@
   "plugins": [
     {
       "name": "genealogy-guide-ru",
-      "source": "."
+      "source": "./"
     }
   ],
   "metadata": {
